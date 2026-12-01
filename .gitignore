@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Database
+*.db
+*.sqlite3
+
+# Uploaded receipt files
+uploads/*
+
+# Environment variables
+.env
+
+# Python cache and test files
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
